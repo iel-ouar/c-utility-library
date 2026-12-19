@@ -14,12 +14,6 @@ From the repository root, run `make` to create `libft.a`. The build uses a C com
 | `make fclean` | Removes object files and the archive |
 | `make re` | Rebuilds the core library from scratch |
 
-**GCC 14 build note:** An unused variable in [ft_putendl_fd.c](ft_putendl_fd.c) triggers `-Werror`. Until it is removed, the following command keeps that specific warning visible while allowing the build to finish:
-
-```sh
-make CFLAGS="-Wall -Wextra -Werror -Wno-error=unused-but-set-variable"
-```
-
 ## Example
 
 Save this as `example.c` beside `libft.h`. It splits a colon-separated string, prints each directory on its own line and frees the allocated memory.
